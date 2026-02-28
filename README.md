@@ -28,5 +28,3 @@ Enter a start URL, depth, and delay, then click `Start`. Use `Search` and `Expor
 
 ## License
 MIT — see `LICENSE`
-# OSINT-web-crawler
-# OSINT-web-crawler
