@@ -1,0 +1,70 @@
+word,count,urls
+vulnerable,11,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+site,9,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+page,9,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+xss,7,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+cors,7,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+cross,4,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+mark,4,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+origin,4,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors
+add,3,https://vulnerable-site.azurewebsites.net/Xss
+message,3,https://vulnerable-site.azurewebsites.net/Xss
+2026,3,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+whitaker,3,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+or,3,https://vulnerable-site.azurewebsites.net/Cors
+scripting,2,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Xss
+attacks,2,https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+it,2,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Xss
+see,2,https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+if,2,https://vulnerable-site.azurewebsites.net/Cors | https://vulnerable-site.azurewebsites.net/Xss
+script,2,https://vulnerable-site.azurewebsites.net/Xss
+burp,2,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors
+suite,2,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors
+resource,2,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors
+sharing,2,https://vulnerable-site.azurewebsites.net/ | https://vulnerable-site.azurewebsites.net/Cors
+header,2,https://vulnerable-site.azurewebsites.net/Cors
+request,2,https://vulnerable-site.azurewebsites.net/Cors
+by,2,https://vulnerable-site.azurewebsites.net/Cors
+box,1,https://vulnerable-site.azurewebsites.net/Xss
+below,1,https://vulnerable-site.azurewebsites.net/Xss
+added,1,https://vulnerable-site.azurewebsites.net/Xss
+bottom,1,https://vulnerable-site.azurewebsites.net/Xss
+as,1,https://vulnerable-site.azurewebsites.net/Xss
+raw,1,https://vulnerable-site.azurewebsites.net/Xss
+html,1,https://vulnerable-site.azurewebsites.net/Xss
+happens,1,https://vulnerable-site.azurewebsites.net/Xss
+print,1,https://vulnerable-site.azurewebsites.net/Xss
+messages,1,https://vulnerable-site.azurewebsites.net/Xss
+home,1,https://vulnerable-site.azurewebsites.net/
+website,1,https://vulnerable-site.azurewebsites.net/
+developed,1,https://vulnerable-site.azurewebsites.net/
+test,1,https://vulnerable-site.azurewebsites.net/
+integration,1,https://vulnerable-site.azurewebsites.net/
+dastardly,1,https://vulnerable-site.azurewebsites.net/
+via,1,https://vulnerable-site.azurewebsites.net/
+portswigger,1,https://vulnerable-site.azurewebsites.net/
+github,1,https://vulnerable-site.azurewebsites.net/
+action,1,https://vulnerable-site.azurewebsites.net/
+contains,1,https://vulnerable-site.azurewebsites.net/
+following,1,https://vulnerable-site.azurewebsites.net/
+vulnerabilities,1,https://vulnerable-site.azurewebsites.net/
+requested,1,https://vulnerable-site.azurewebsites.net/Cors
+response,1,https://vulnerable-site.azurewebsites.net/Cors
+access,1,https://vulnerable-site.azurewebsites.net/Cors
+control,1,https://vulnerable-site.azurewebsites.net/Cors
+allow,1,https://vulnerable-site.azurewebsites.net/Cors
+set,1,https://vulnerable-site.azurewebsites.net/Cors
+value,1,https://vulnerable-site.azurewebsites.net/Cors
+none,1,https://vulnerable-site.azurewebsites.net/Cors
+specified,1,https://vulnerable-site.azurewebsites.net/Cors
+inspecting,1,https://vulnerable-site.azurewebsites.net/Cors
+headers,1,https://vulnerable-site.azurewebsites.net/Cors
+browser,1,https://vulnerable-site.azurewebsites.net/Cors
+developer,1,https://vulnerable-site.azurewebsites.net/Cors
+tools,1,https://vulnerable-site.azurewebsites.net/Cors
+sending,1,https://vulnerable-site.azurewebsites.net/Cors
+customised,1,https://vulnerable-site.azurewebsites.net/Cors
+using,1,https://vulnerable-site.azurewebsites.net/Cors
+postman,1,https://vulnerable-site.azurewebsites.net/Cors
+online,1,https://vulnerable-site.azurewebsites.net/Cors
+reqbin,1,https://vulnerable-site.azurewebsites.net/Cors
